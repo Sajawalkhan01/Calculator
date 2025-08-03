@@ -1,0 +1,174 @@
+* {
+  box-sizing: border-box;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+.left-side {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+}
+
+.top-left {
+  flex: 1.4;
+  background-color: #e0ac69;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bottom-left {
+  flex: 0.6;
+  background-color: #333333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.right-side {
+  width: 50%;
+  background-color: #1b4543;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.label-title {
+  font-size: 4.5rem;
+  margin: 0;
+  font-family: Roboto;
+  animation: popIn 1s ease;
+  color: #222;
+  text-shadow: 4px 4px 15px rgba(0, 0, 0, 0.6);
+}
+@keyframes popIn {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.label-name {
+  font-size: 2rem;
+  color: white;
+  margin: 0;
+  font-family: Roboto;
+  text-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+  animation: popIn 1s ease;
+}
+
+
+.calculator {
+  background-color: black;
+  padding: 20px;
+  border-radius: 35px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  width: 320px;
+}
+
+.calculator input {
+  width: 100%;
+  height: 50px;
+  font-size: 2.5rem;
+  text-align: right;
+  margin-bottom: 100px;
+  padding: 5px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+button {
+  width: 60px;
+  height: 60px;
+  font-size: 1.3rem;
+  border: none;
+  background-color: #D4D4D2;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button:hover {
+  background-color: #ccc;
+}
+.light-gray {
+  background-color: #D4D4D2;
+  color: black;
+}
+
+
+.orange {
+  background-color: #FF9500;
+}
+
+
+.dark-gray {
+  background-color: #505050;
+  color: white;
+}
+
+
+.zero {
+  grid-column: span 2;
+}
+
+
+.equal {
+  grid-row: span 2;
+}
+
+.zero-btn {
+  grid-column: span 2;
+  width: 130px;
+  border-radius: 40px;
+}
+
+.equals-btn {
+  grid-row: span 2;
+  height: 130px;
+  border-radius: 40px;
+}
+
+.light-gray:hover {
+  background-color: #BEBEBC;
+}
+
+.orange:hover {
+  background-color: #e07c00;
+}
+
+.dark-gray:hover {
+  background-color: #3a3a3a;
+  color: white;
+}
+
